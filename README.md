@@ -2,7 +2,7 @@
 
 A dead-simple, browser-only week planner: **the next 7 days on an hourly grid**, driven by drag & drop. Built for 3D print queues, works for anything. No server, no account, no cloud.
 
-👉 **Live:** https://mateuszoleksy.github.io/horario/
+👉 **Live:** https://olexy-labs.github.io/horario/
 
 ![Typing a task with a date, dropping a calendar file and a link, resizing, moving and ticking off tasks](media/demo.gif)
 
